@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv \"sawan.jpeg\" \"sawan-wishes.jpeg\")",
+      "Bash(mv \"tum se.jpeg\" \"couple-bench.jpeg\")",
+      "Bash(mv \"photoooooo.jpeg\" \"couple-walking.jpeg\")",
+      "Bash(mv \"magic_edit#TUFIUTJEVXJmME0jMSM4ZjJjYmQzZTI3MDMwNjZlNDFhZDk5NzViNDBiYjAwMiMxMDI0IyNUUkFOU0ZPUk1BVElPTl9SRVFVRVNU.jpg\" \"cat-and-girl-happy.jpg\")",
+      "Bash(mv \"A cute small child crying after a playful cat has stolen her food, cat eating the food happily in the background, child sitting with tears and sad expression, cozy home setting, warm bright colors, flat cartoon ill.jpg\" \"cat-stole-food.jpg\")",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(git config *)",
+      "Bash(echo \"EXIT:$?\")",
+      "Read(//c/Users/shukl/**)",
+      "PowerShell(git config --global --get user.name; git config --global --get user.email; Test-Path \"$env:USERPROFILE\\\\.gitconfig\")"
+    ]
+  }
+}
