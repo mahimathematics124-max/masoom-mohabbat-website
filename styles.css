@@ -347,6 +347,23 @@ a {
   color: rgba(74, 14, 31, 0.35);
 }
 
+/* Caption overlay for gallery photos — add class="has-caption" + a
+   .gallery-caption div to any gallery-item to reuse this on future photos */
+.gallery-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.5rem 0.85rem 0.85rem;
+  background: linear-gradient(to top, rgba(42, 6, 15, 0.88), rgba(42, 6, 15, 0));
+  color: var(--gold-light);
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
 /* ============ FOLLOW US SECTION ============ */
 .follow {
   background: linear-gradient(160deg, var(--maroon-dark), var(--maroon-darkest));
